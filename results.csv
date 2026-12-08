@@ -1,0 +1,3 @@
+model,AUC_all,AUC_low_similarity,MCC
+AAC only,0.936,0.828,0.557
+AAC + dipeptide,0.934,0.805,0.542
